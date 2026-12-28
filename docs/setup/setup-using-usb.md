@@ -21,7 +21,7 @@ Select it and click 'Connect', you should now see these options:
 
 _Note: You only need to choose the 'Install' option if you wanted to reset the devices firmware (which would be to the latest version)._
 
-What you need to do now is just connect it to Wi-Fi since the device has the firmware installed already.  Choose 'Connect to Wi-Fi'.
+What you need to do now is just connect it to Wi-Fi since the device has the firmware installed already.  Choose 'Connect to Wi-Fi'. If you later want to change the Wi-Fi its on this option will say 'Change Wi-Fi' instead.
 
 Select your Wi-Fi SSID and enter the password
 
