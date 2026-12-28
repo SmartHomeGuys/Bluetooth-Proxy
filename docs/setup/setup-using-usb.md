@@ -1,7 +1,7 @@
 # Setup using USB
 The device already comes with the firmware flashed, but needs to be connected to Wi-Fi (these instructions can also be used to change the Wi-Fi on an existing device).
 
-_Note: When you first power on the device it's Led will be solid Red, this just means it is not connected to your Wi-Fi, once it is the Led will be off._
+_Note: When you first power on the device it's Led will be flashing yellow, this just means it is not connected to Home Assistant, once it is the Led will be off._
 
 To setup via USB, Open a Chrome browser to this page:
 
@@ -27,7 +27,7 @@ Select your Wi-Fi SSID and enter the password
 
 ![](images/Setup-USB-Connect-to-wifi.png)
 
-Once connected to Wi-Fi the Red Led will turn off and you should be asked to Add the device to Home Assistant.
+Once connected to Wi-Fi you should be asked to Add the device to Home Assistant.
 
 
 ![](images/Setup-USB-Ask-to-add-to-homeassistant.png)
