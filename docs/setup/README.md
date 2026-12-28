@@ -24,6 +24,9 @@ wifi:
 ```
 Documentation for the above is here: <a href="https://esphome.io/components/wifi">https://esphome.io/components/wifi</a>
 
+- Need to change the Wi-Fi a device is already on you can do this by following the [Setup using USB guide](setup-using-usb.md)
+
+
 ## Step 2: Add to Home Assistant (optional)
 If you missed it in the previous guides, you can add the device so it appears in Home Assistant by following [this guide](add-to-home-assistant.md).  
 
