@@ -1,5 +1,5 @@
 # Setup using USB
-The device already comes with the firmware flashed, but needs to be connected to Wi-Fi.
+The device already comes with the firmware flashed, but needs to be connected to Wi-Fi (these instructions can also be used to change the Wi-Fi on an existing device).
 
 _Note: When you first power on the device it's Led will be solid Red, this just means it is not connected to your Wi-Fi, once it is the Led will be off._
 
